@@ -1,0 +1,18 @@
+{
+  "schema_version": 2,
+  "versions": [
+    {
+      "strategy": "RELAY",
+      "version": "2026-12-13",
+      "status": "research",
+      "directory": "prompts/relay/snapshot-2026-12-13",
+      "prompt_sha256": "092a841682c0be7e7113e225b2bb26892afddd4ac617419fecda3a211f9a365c",
+      "ciphertext_sha256": "3fcf41046a37bec7468d1c2a95fe197ba54e6206515a9be71265691b4e43db76"
+    }
+  ],
+  "current_versions": {
+    "RELAY": "2026-12-13"
+  },
+  "current_prompt_version": "2026-12-13",
+  "baseline_version": "2026-12-13"
+}
