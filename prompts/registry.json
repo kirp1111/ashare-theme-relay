@@ -8,11 +8,19 @@
       "directory": "prompts/relay/snapshot-2026-12-13",
       "prompt_sha256": "092a841682c0be7e7113e225b2bb26892afddd4ac617419fecda3a211f9a365c",
       "ciphertext_sha256": "3fcf41046a37bec7468d1c2a95fe197ba54e6206515a9be71265691b4e43db76"
+    },
+    {
+      "strategy": "RELAY",
+      "version": "4.3.2",
+      "status": "frozen_research",
+      "directory": "prompts/relay/v4.3.2",
+      "prompt_sha256": "17a5876b8107cb4effd83f7a096efec1615784a255faa3f47cdfb800aa57827b",
+      "ciphertext_sha256": "5b6504362a6345cf89048bf4bc92ab8ae3b375dac6c986ce74d33247215bb108"
     }
   ],
   "current_versions": {
-    "RELAY": "2026-12-13"
+    "RELAY": "4.3.2"
   },
-  "current_prompt_version": "2026-12-13",
+  "current_prompt_version": "4.3.2",
   "baseline_version": "2026-12-13"
 }

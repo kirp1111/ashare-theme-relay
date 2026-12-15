@@ -1,0 +1,16 @@
+{
+  "strategy": "RELAY",
+  "version": "4.3.2",
+  "status": "frozen_research",
+  "prompt_sha256": "17a5876b8107cb4effd83f7a096efec1615784a255faa3f47cdfb800aa57827b",
+  "ciphertext_sha256": "5b6504362a6345cf89048bf4bc92ab8ae3b375dac6c986ce74d33247215bb108",
+  "parent_version": "2026-12-13",
+  "algorithm": "AES-256-GCM",
+  "sealed_on": "2026-12-15",
+  "source": "V4.3.2 独立提示词冻结版",
+  "title": "主线情绪与资金接力",
+  "stage": "首板至三板",
+  "change": "更新研究提示词与验证口径，保留历史版本和执行基线。",
+  "same_input_replay": "not_run",
+  "deployment": "archive_only"
+}
